@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Settings Form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <form id="settingsForm" class="settings-card" novalidate>
+        <h1>Account Settings</h1>
+        <p class="subtitle">Keep your profile information up to date.</p>
+
+        <div class="field-group">
+          <label for="fullName">Full name</label>
+          <input id="fullName" name="fullName" type="text" required minlength="2" maxlength="40" />
+          <small class="error" id="fullNameError"></small>
+        </div>
+
+        <div class="field-group">
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" required />
+          <small class="error" id="emailError"></small>
+        </div>
+
+        <div class="field-group">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" required minlength="8" />
+          <small class="error" id="passwordError"></small>
+        </div>
+
+        <div class="field-group">
+          <label for="confirmPassword">Confirm password</label>
+          <input id="confirmPassword" name="confirmPassword" type="password" required />
+          <small class="error" id="confirmPasswordError"></small>
+        </div>
+
+        <div class="field-group">
+          <label for="theme">Preferred theme</label>
+          <select id="theme" name="theme" required>
+            <option value="">Choose a theme</option>
+            <option value="light">Light</option>
+            <option value="dark">Dark</option>
+            <option value="system">System default</option>
+          </select>
+          <small class="error" id="themeError"></small>
+        </div>
+
+        <label class="checkbox-row" for="updates">
+          <input id="updates" name="updates" type="checkbox" />
+          <span>Send me product updates</span>
+        </label>
+
+        <button type="submit">Save settings</button>
+        <p id="formMessage" class="form-message" aria-live="polite"></p>
+      </form>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
